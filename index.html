@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dizi Quiz — Gizlilik Politikası</title>
+<meta name="claude:search" content="Privacy policy page for an iOS trivia game about Turkish television series. Explains what the app collects: Game Center player name and scores for leaderboards, quiz questions downloaded from a cloud database, and statistics kept only on the phone. States that there is no advertising, no analytics and no tracking. Written in Turkish, with a plain readable legal layout in light and dark themes.">
+<style>
+  :root{
+    --bg:#faf9f7; --card:#ffffff; --ink:#1d1b24; --muted:#5f5b6b;
+    --line:#e6e3ec; --accent:#7a4fe0; --warn-bg:#fff6e5; --warn-line:#f0b24d; --warn-ink:#6b4a10;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){--bg:#141318; --card:#1c1a22; --ink:#edeaf2; --muted:#a39eb0;
+      --line:#2c2936; --accent:#b49bff; --warn-bg:#352a14; --warn-line:#8a6a25; --warn-ink:#f0d9a8;}
+  }
+  :root[data-theme="dark"]{--bg:#141318; --card:#1c1a22; --ink:#edeaf2; --muted:#a39eb0;
+    --line:#2c2936; --accent:#b49bff; --warn-bg:#352a14; --warn-line:#8a6a25; --warn-ink:#f0d9a8;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.65;font-size:17px;padding:0 16px}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+  .wrap{max-width:720px;margin:0 auto;padding:48px 0 80px}
+  h1{font-size:30px;line-height:1.25;margin:0 0 6px}
+  .sub{color:var(--muted);font-size:15px;margin:0 0 32px}
+  h2{font-size:20px;margin:38px 0 10px;padding-top:4px}
+  h3{font-size:16px;margin:24px 0 6px}
+  p,li{color:var(--ink)}
+  ul{padding-left:22px}
+  li{margin-bottom:7px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:20px 0}
+  .fill{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);
+    border-radius:12px;padding:14px 16px;margin:20px 0;font-size:15px}
+  .fill b{font-weight:700}
+  code{background:var(--line);padding:2px 6px;border-radius:5px;font-size:14px}
+  a{color:var(--accent)}
+  hr{border:0;border-top:1px solid var(--line);margin:34px 0}
+  .foot{color:var(--muted);font-size:14px}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--muted);font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>Gizlilik Politikası</h1>
+<p class="sub">Dizi Quiz · Son güncelleme: <strong>12 Aralık 2026</strong></p>
+
+
+
+<p>
+  Dizi Quiz, Türk dizileri üzerine bir bilgi yarışması uygulamasıdır.
+  Uygulamayı <strong>Oguzhan Çetin</strong> geliştirmektedir.
+  Bu metin, uygulamanın hangi verilere eriştiğini ve bunlarla ne yaptığını açıklar.
+</p>
+
+<div class="card">
+  <strong>Kısaca:</strong> Uygulama reklam göstermez, seni takip etmez,
+  analiz veya izleme aracı kullanmaz ve kişisel verilerini kimseye satmaz.
+  Oyun istatistiklerin yalnızca kendi telefonunda saklanır.
+</div>
+
+<h2>1. Toplanan veriler</h2>
+
+<table>
+  <tr><th>Veri</th><th>Nerede durur</th><th>Neden</th></tr>
+  <tr>
+    <td>Game Center takma adın ve oyuncu kimliğin</td>
+    <td>Apple'ın sunucuları</td>
+    <td>Çok oyunculu eşleşme ve sıralama tablosu</td>
+  </tr>
+  <tr>
+    <td>Quiz puanların</td>
+    <td>Apple'ın sunucuları (Game Center sıralaması)</td>
+    <td>Diğer oyuncularla sıralamada karşılaştırma</td>
+  </tr>
+  <tr>
+    <td>Uygulama içi profilin, istatistiklerin ve başarımların</td>
+    <td>Yalnızca telefonunda</td>
+    <td>İlerlemeni göstermek</td>
+  </tr>
+  <tr>
+    <td>IP adresin</td>
+    <td>Google (Firebase) sunucu kayıtları</td>
+    <td>Soruların indirilmesi sırasında teknik olarak oluşur</td>
+  </tr>
+</table>
+
+<h3>Game Center</h3>
+<p>
+  Çok oyunculu mod ve sıralama tabloları Apple'ın Game Center servisiyle çalışır.
+  Bu özellikleri kullandığında Game Center takma adın ve puanın, sıralama tablosunda
+  ve eşleştiğin rakibe görünür. Game Center hesabını Apple yönetir; uygulama
+  bu hesabın şifresine veya Apple Kimliğine erişemez. Sıralamada görünmek
+  istemiyorsan cihazının Game Center ayarlarından profilini gizleyebilir veya
+  Game Center'dan çıkış yapabilirsin; uygulamanın tek kişilik modu buna rağmen çalışır.
+</p>
+
+<h3>Soruların indirilmesi</h3>
+<p>
+  Quiz soruları Google Firebase (Cloud Firestore) üzerinde saklanır ve uygulama
+  açıldığında indirilir. Bu istek sırasında uygulama <strong>hiçbir kişisel veri
+  göndermez</strong> — yalnızca soruları ister. Her internet isteğinde olduğu gibi
+  IP adresin Google'ın sunucu kayıtlarına düşer. İndirilen sorular telefonunda
+  saklanır, böylece uygulama internet olmadan da çalışır.
+</p>
+
+<h3>Telefonunda kalan veriler</h3>
+<p>
+  Seçtiğin görünen ad, avatar, oynanan oyun sayısı, puanların, doğru cevap sayın
+  ve açtığın başarımlar cihazının kendi depolamasında tutulur. Bu veriler
+  telefonundan çıkmaz, bize veya üçüncü taraflara gönderilmez. Uygulamayı
+  sildiğinde hepsi silinir.
+</p>
+
+<h2>2. Olmayan şeyler</h2>
+<ul>
+  <li>Reklam yok, reklam ağı yok.</li>
+  <li>Analitik veya kullanıcı izleme aracı yok.</li>
+  <li>Cihazlar arası veya uygulamalar arası takip yok.</li>
+  <li>Hesap oluşturma, e-posta veya telefon numarası istenmiyor.</li>
+  <li>Konum, kişiler, fotoğraflar, kamera veya mikrofon erişimi yok.</li>
+  <li>Veri satışı veya pazarlama amaçlı paylaşım yok.</li>
+</ul>
+
+<h2>3. Çocuklar</h2>
+<p>
+  Uygulama her yaşa uygundur ve çocuklardan bilerek kişisel veri toplamaz.
+  Çocukların Game Center kullanımı Apple'ın Aile Paylaşımı ve ebeveyn denetimi
+  ayarlarıyla sınırlandırılabilir.
+</p>
+
+<h2>4. Üçüncü taraf servisler</h2>
+<p>
+  Uygulama iki dış servise dayanır. Her ikisinin de kendi gizlilik politikaları geçerlidir:
+</p>
+<ul>
+  <li><a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple — Game Center</a></li>
+  <li><a href="https://firebase.google.com/support/privacy" rel="noopener">Google — Firebase</a></li>
+</ul>
+
+<h2>5. Haklarınız</h2>
+<p>
+  Avrupa Birliği'nde (GDPR) ve Türkiye'de (KVKK) bulunan kullanıcılar,
+  kendileriyle ilgili verilere erişme, düzeltme ve silinmesini isteme hakkına sahiptir.
+  Uygulamanın kendisi sunucularında kişisel veri tutmadığı için:
+</p>
+<ul>
+  <li><strong>Telefondaki veriler:</strong> uygulamayı silmek hepsini kaldırır.</li>
+  <li><strong>Game Center verileri:</strong> Apple üzerinden yönetilir; sıralamadan
+      çıkmak için Game Center profilini gizleyebilirsin.</li>
+</ul>
+<p>Bir talebin varsa aşağıdaki adresten yazabilirsin.</p>
+
+<h2>6. Değişiklikler</h2>
+<p>
+  Bu politika zaman zaman güncellenebilir. Güncellenen sürüm bu adreste yayınlanır
+  ve en üstteki tarih değiştirilir.
+</p>
+
+<h2>7. İletişim</h2>
+<p>
+  Sorular için: <a href="mailto:oguzhan.cetin.deu@gmail.com">oguzhan.cetin.deu@gmail.com</a>
+</p>
+
+<hr>
+
+<p class="foot">
+  Dizi Quiz bağımsız bir hayran projesidir. Hiçbir televizyon kanalı, yapım şirketi
+  veya hak sahibiyle bağlantısı, ortaklığı ya da onayı yoktur. Dizi adları yalnızca
+  soruların hangi konuya ait olduğunu belirtmek için kullanılmaktadır.
+</p>
+
+</div>
+</body>
+</html>
